@@ -1,0 +1,314 @@
+[
+  {
+    "sku": "EC-SWB-714-LP",
+    "group": "swabs",
+    "iso_classes": [
+      "ISO 4",
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "L 127.5 mm (±3.5) · Head 25.7 × 12.7 × 4.2 mm",
+    "solvent_fit": {
+      "ipa": "ok",
+      "acetone_mek": "ok",
+      "di_water": "ok",
+      "dry_esd": "caution"
+    },
+    "note": "L 127.5 mm (±3.5) · Head 25.7 × 12.7 × 4.2 mm"
+  },
+  {
+    "sku": "EC-SWB-761-LG",
+    "group": "swabs",
+    "iso_classes": [
+      "ISO 4",
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "L 162.5 mm (±3.0) · Head 16.8 × 6.8 × 3.2 mm · Ø3.2 mm Rod",
+    "solvent_fit": {
+      "ipa": "ok",
+      "acetone_mek": "ok",
+      "di_water": "ok",
+      "dry_esd": "caution"
+    },
+    "note": "L 162.5 mm (±3.0) · Head 16.8 × 6.8 × 3.2 mm · Ø3.2 mm Rod"
+  },
+  {
+    "sku": "EC-SWB-743-PT",
+    "group": "swabs",
+    "iso_classes": [
+      "ISO 4",
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "L 70.0 mm (±3.0) · Head 12.0 × 4.0 × 3.5 mm",
+    "solvent_fit": {
+      "ipa": "ok",
+      "acetone_mek": "ok",
+      "di_water": "ok",
+      "dry_esd": "caution"
+    },
+    "note": "L 70.0 mm (±3.0) · Head 12.0 × 4.0 × 3.5 mm"
+  },
+  {
+    "sku": "EC-SWB-712-FM",
+    "group": "swabs",
+    "iso_classes": [
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "L 128.0 mm (±4.0) · Head 25.0 × 12.7 × 6.5–7.8 mm",
+    "solvent_fit": {
+      "ipa": "ok",
+      "acetone_mek": "avoid",
+      "di_water": "ok",
+      "dry_esd": "caution"
+    },
+    "note": "L 128.0 mm (±4.0) · Head 25.0 × 12.7 × 6.5–7.8 mm"
+  },
+  {
+    "sku": "EC-SWB-757-FM",
+    "group": "swabs",
+    "iso_classes": [
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "L 70.0 mm (±3.0) · Head 10.5 × 3.5 × 3.5 mm",
+    "solvent_fit": {
+      "ipa": "ok",
+      "acetone_mek": "avoid",
+      "di_water": "ok",
+      "dry_esd": "caution"
+    },
+    "note": "L 70.0 mm (±3.0) · Head 10.5 × 3.5 × 3.5 mm"
+  },
+  {
+    "sku": "EC-SWB-ESD-758",
+    "group": "swabs",
+    "iso_classes": [
+      "ISO 4",
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "L 71.0 mm (90.5 mm opt.) · Head 11.0 × 3.8 mm · 10⁶–10⁹ Ω",
+    "solvent_fit": {
+      "ipa": "ok",
+      "acetone_mek": "caution",
+      "di_water": "ok",
+      "dry_esd": "ok"
+    },
+    "note": "L 71.0 mm (90.5 mm opt.) · Head 11.0 × 3.8 mm · 10⁶–10⁹ Ω"
+  },
+  {
+    "sku": "EC-SWB-MF-68",
+    "group": "swabs",
+    "iso_classes": [
+      "ISO 4",
+      "ISO 5",
+      "ISO 6"
+    ],
+    "dims": "L 68.0 mm · Head 10.5 × 3.5 × 2.8 mm",
+    "solvent_fit": {
+      "ipa": "ok",
+      "acetone_mek": "ok",
+      "di_water": "ok",
+      "dry_esd": "caution"
+    },
+    "note": "L 68.0 mm · Head 10.5 × 3.5 × 2.8 mm"
+  },
+  {
+    "sku": "EC-WIP-909-LS",
+    "group": "wipers",
+    "iso_classes": [
+      "ISO 4",
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "228 × 228 mm (9 × 9\") · 140 gsm · Laser-Sealed",
+    "solvent_fit": {
+      "ipa": "ok",
+      "acetone_mek": "ok",
+      "di_water": "ok",
+      "dry_esd": "caution"
+    },
+    "note": "228 × 228 mm (9 × 9\") · 140 gsm · Laser-Sealed"
+  },
+  {
+    "sku": "EC-WIP-404-LS",
+    "group": "wipers",
+    "iso_classes": [
+      "ISO 4",
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "102 × 102 mm (4 × 4\") · 120 gsm · Laser-Sealed",
+    "solvent_fit": {
+      "ipa": "ok",
+      "acetone_mek": "ok",
+      "di_water": "ok",
+      "dry_esd": "caution"
+    },
+    "note": "102 × 102 mm (4 × 4\") · 120 gsm · Laser-Sealed"
+  },
+  {
+    "sku": "EC-WIP-909-NW",
+    "group": "wipers",
+    "iso_classes": [
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "228 × 228 mm (9 × 9\") · 68 gsm · 55/45 Non-Woven",
+    "solvent_fit": {
+      "ipa": "ok",
+      "acetone_mek": "caution",
+      "di_water": "ok",
+      "dry_esd": "caution"
+    },
+    "note": "228 × 228 mm (9 × 9\") · 68 gsm · 55/45 Non-Woven"
+  },
+  {
+    "sku": "EC-WIP-IPA-70",
+    "group": "wipers",
+    "iso_classes": [
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "228 × 228 mm (9 × 9\") · 68 gsm 55/45 · 70% IPA",
+    "solvent_fit": {
+      "ipa": "ok",
+      "acetone_mek": "avoid",
+      "di_water": "avoid",
+      "dry_esd": "avoid"
+    },
+    "note": "228 × 228 mm (9 × 9\") · 68 gsm 55/45 · 70% IPA"
+  },
+  {
+    "sku": "EC-MAT-2436-BL",
+    "group": "esd_mats",
+    "iso_classes": [
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "600 × 900 mm (24 × 36\") · 30 Layers · Blue",
+    "solvent_fit": {
+      "ipa": "avoid",
+      "acetone_mek": "avoid",
+      "di_water": "avoid",
+      "dry_esd": "avoid"
+    },
+    "note": "600 × 900 mm (24 × 36\") · 30 Layers · Blue"
+  },
+  {
+    "sku": "EC-MAT-1836-WH",
+    "group": "esd_mats",
+    "iso_classes": [
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "450 × 900 mm (18 × 36\") · 30 Layers · White",
+    "solvent_fit": {
+      "ipa": "avoid",
+      "acetone_mek": "avoid",
+      "di_water": "avoid",
+      "dry_esd": "avoid"
+    },
+    "note": "450 × 900 mm (18 × 36\") · 30 Layers · White"
+  },
+  {
+    "sku": "EC-ESD-GLV-300",
+    "group": "esd_mats",
+    "iso_classes": [
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "L 300 mm (12\") · 0.12 mm Palm · Sizes S–XL",
+    "solvent_fit": {
+      "ipa": "caution",
+      "acetone_mek": "avoid",
+      "di_water": "caution",
+      "dry_esd": "caution"
+    },
+    "note": "L 300 mm (12\") · 0.12 mm Palm · Sizes S–XL"
+  },
+  {
+    "sku": "EC-ESD-TWZ-CF",
+    "group": "esd_mats",
+    "iso_classes": [
+      "ISO 4",
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "L 130 mm · Replaceable CF Tips · 10⁶–10⁸ Ω",
+    "solvent_fit": {
+      "ipa": "ok",
+      "acetone_mek": "ok",
+      "di_water": "ok",
+      "dry_esd": "ok"
+    },
+    "note": "L 130 mm · Replaceable CF Tips · 10⁶–10⁸ Ω"
+  },
+  {
+    "sku": "EC-ESD-BMT-600",
+    "group": "esd_mats",
+    "iso_classes": [
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "600 × 1200 × 2.0 mm · 2×10 mm Snaps · Green/Grey",
+    "solvent_fit": {
+      "ipa": "ok",
+      "acetone_mek": "avoid",
+      "di_water": "ok",
+      "dry_esd": "ok"
+    },
+    "note": "600 × 1200 × 2.0 mm · 2×10 mm Snaps · Green/Grey"
+  },
+  {
+    "sku": "EC-SMT-DEK-520",
+    "group": "smt_paper",
+    "iso_classes": [
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "Paper 520 mm × 10 m · Core 530 mm · ID 19.5 mm · OD ≈ 60 mm (max 62 mm)",
+    "solvent_fit": {
+      "ipa": "ok",
+      "acetone_mek": "caution",
+      "di_water": "ok",
+      "dry_esd": "caution"
+    },
+    "note": "Paper 520 mm × 10 m · Core 530 mm · ID 19.5 mm · OD ≈ 60 mm (max 62 mm)"
+  },
+  {
+    "sku": "EC-PAP-A4-72G",
+    "group": "smt_paper",
+    "iso_classes": [
+      "ISO 5",
+      "ISO 6",
+      "ISO 7"
+    ],
+    "dims": "210 × 297 mm (A4) · 72 gsm · White / Blue",
+    "solvent_fit": {
+      "ipa": "caution",
+      "acetone_mek": "avoid",
+      "di_water": "caution",
+      "dry_esd": "caution"
+    },
+    "note": "210 × 297 mm (A4) · 72 gsm · White / Blue"
+  }
+]

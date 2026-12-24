@@ -1,0 +1,182 @@
+[
+  {
+    "sku_code": "EC-SWB-714-LP",
+    "series": "S01",
+    "name_en": "EC-SWB-714-LP · 127.5 mm Large Rectangular Knitted Polyester Swab (Compat. TX714A)",
+    "dimensions_mm": "L 127.5 mm (±3.5) · Head 25.7 × 12.7 × 4.2 mm",
+    "material_or_grade": "ISO Class 4–5 · 100% double-layer knitted polyester head, virgin polypropylene handle, thermal-bonded (zero adhesive)",
+    "key_specification": "Ultra-low LPC (≥0.5 µm) & NVR (DI/IPA), silicone- & amide-free; DI-water cleanroom laundered",
+    "compat_reference": "Compatible with TX714A format (independent industrial replacement)",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-swb-714-lp-large-polyester-cleanroom-swab/"
+  },
+  {
+    "sku_code": "EC-SWB-761-LG",
+    "series": "S01",
+    "name_en": "EC-SWB-761-LG · 162.5 mm Long-Handle Knitted Polyester Swab (Compat. TX761)",
+    "dimensions_mm": "L 162.5 mm (±3.0) · Head 16.8 × 6.8 × 3.2 mm · Ø3.2 mm Rod",
+    "material_or_grade": "ISO Class 4–5 · 100% double-layer knitted polyester head on rigid 162.5 mm virgin polypropylene handle, thermal-bonded",
+    "key_specification": "Ultra-low LPC & NVR; DI-water laundered; adhesive-free thermal seal prevents head detachment in deep cavities",
+    "compat_reference": "Compatible with TX761 format (independent industrial replacement)",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-swb-761-lg-long-handle-polyester-swab/"
+  },
+  {
+    "sku_code": "EC-SWB-743-PT",
+    "series": "S01",
+    "name_en": "EC-SWB-743-PT · 70 mm Small Precision Knitted Polyester Swab (Compat. TX743B)",
+    "dimensions_mm": "L 70.0 mm (±3.0) · Head 12.0 × 4.0 × 3.5 mm",
+    "material_or_grade": "ISO Class 4–5 · 70 mm small precision knitted polyester swab (envelope compat. TX743B; rigid 12.0 × 4.0 × 3.5 mm mini-paddle standard, tapered tip option on RFQ), thermal-bonded on rigid virgin PP shaft",
+    "key_specification": "Ultra-low particle generation & low NVR; ideal for tight grooves without unraveling or shedding fibers",
+    "compat_reference": "Envelope compat. TX743B (rigid 12.0 × 4.0 × 3.5 mm mini-paddle standard; tapered tip option on RFQ — independent industrial supply)",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-swb-743-pt-precision-pointed-polyester-swab/"
+  },
+  {
+    "sku_code": "EC-SWB-712-FM",
+    "series": "S02",
+    "name_en": "EC-SWB-712-FM · 128 mm Large 100 PPI Polyurethane Foam Swab (Compat. TX712A)",
+    "dimensions_mm": "L 128.0 mm (±4.0) · Head 25.0 × 12.7 × 6.5–7.8 mm",
+    "material_or_grade": "ISO Class 5–6 · 100 PPI open-cell reticulated polyurethane foam head thermal-bonded over internal PP paddle, silicone-free",
+    "key_specification": "High liquid retention & cushioned wiping; cleanroom washed for low NVR & zero adhesive extractables",
+    "compat_reference": "Compatible with TX712A format (independent industrial replacement)",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-swb-712-fm-large-polyurethane-foam-swab/"
+  },
+  {
+    "sku_code": "EC-SWB-757-FM",
+    "series": "S02",
+    "name_en": "EC-SWB-757-FM · 70 mm Micro-Paddle 100 PPI Polyurethane Foam Swab (Compat. TX757B)",
+    "dimensions_mm": "L 70.0 mm (±3.0) · Head 10.5 × 3.5 × 3.5 mm",
+    "material_or_grade": "ISO Class 5–6 · 70 mm micro-paddle 100 PPI reticulated PU foam swab thermal-bonded to virgin PP handle (for pointed cylindrical tip, see EC-SWB-750-PT / TX750B in S02)",
+    "key_specification": "Lint-free open-cell foam traps microscopic debris inside pores; silicone-, amide- & DOP-free",
+    "compat_reference": "Compatible with TX757B 70 mm micro-paddle 100 PPI foam format (independent industrial replacement; for pointed cylindrical tip see EC-SWB-750-PT / TX750B in S02)",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-swb-757-fm-mini-precision-foam-swab/"
+  },
+  {
+    "sku_code": "EC-SWB-ESD-758",
+    "series": "S03",
+    "name_en": "EC-SWB-ESD-758 · 71 mm Static-Dissipative ESD Handle Polyester Cleanroom Swab",
+    "dimensions_mm": "L 71.0 mm (90.5 mm opt.) · Head 11.0 × 3.8 mm · 10⁶–10⁹ Ω",
+    "material_or_grade": "ISO Class 4–5 · Double-layer knitted polyester tip thermal-bonded to inherently static-dissipative polypropylene handle (non-sloughing)",
+    "key_specification": "Surface resistance 10⁶–10⁹ Ω (humidity-independent permanent polymer); static decay < 2.0 s; ultra-low LPC/NVR",
+    "compat_reference": "Compact 71 mm ESD handle format (standard TX758E is 90.5 mm — confirm 71 mm vs. 90.5 mm reach on RFQ)",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-swb-esd-758-dissipative-polyester-swab/"
+  },
+  {
+    "sku_code": "EC-SWB-MF-68",
+    "series": "S03",
+    "name_en": "EC-SWB-MF-68 · 68 mm Ultra-Fine Optical Microfiber Cleanroom Swab (ISO Class 4)",
+    "dimensions_mm": "L 68.0 mm · Head 10.5 × 3.5 × 2.8 mm",
+    "material_or_grade": "ISO Class 4 · Ultra-fine woven continuous-filament microfiber tip (polyester/nylon split fiber) thermal-bonded to 68 mm PP handle",
+    "key_specification": "Ultra-low NVR (<0.05 mg/swab) & sub-micron particulate lift without scratching delicate AR/dielectric coatings",
+    "compat_reference": "Precision industrial optical microfiber format (independent supply)",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-swb-mf-68-optical-microfiber-swab/"
+  },
+  {
+    "sku_code": "EC-WIP-909-LS",
+    "series": "S04",
+    "name_en": "EC-WIP-909-LS · 9×9\" (228×228 mm) 140 gsm Laser-Sealed Polyester Cleanroom Wiper",
+    "dimensions_mm": "228 × 228 mm (9 × 9\") · 140 gsm · Laser-Sealed",
+    "material_or_grade": "ISO Class 4–5 · 100% continuous-filament double-knit interlock polyester, 140 gsm, 4-side laser-sealed border",
+    "key_specification": "LPC (≥0.5 µm) ≤ 6 × 10⁶ particles/m² · NVR (DI/IPA) ≤ 0.08 g/m² · Low Na⁺/K⁺/Cl⁻ ions (IEST-RP-CC004.4)",
+    "compat_reference": "Standard 9×9\" ISO 4–5 laser-sealed format (independent industrial supply)",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-wip-909-ls-9x9-laser-sealed-polyester-wiper/"
+  },
+  {
+    "sku_code": "EC-WIP-404-LS",
+    "series": "S04",
+    "name_en": "EC-WIP-404-LS · 4×4\" (102×102 mm) Laser-Sealed Interlock Polyester Wiper (ISO 4–5)",
+    "dimensions_mm": "102 × 102 mm (4 × 4\") · 120 gsm · Laser-Sealed",
+    "material_or_grade": "ISO Class 4–5 · 100% continuous-filament interlock polyester, 120 gsm, 4-side laser-sealed border, 4×4\" precision format",
+    "key_specification": "DI-water laundered; ultra-low LPC & NVR; eliminates wiper over-consumption on small precision benches",
+    "compat_reference": "Standard 4×4\" ISO 4–5 laser-sealed format (independent industrial supply)",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-wip-404-ls-4x4-laser-sealed-interlock-wiper/"
+  },
+  {
+    "sku_code": "EC-WIP-909-NW",
+    "series": "S05",
+    "name_en": "EC-WIP-909-NW · 9×9\" (228×228 mm) 68 gsm Poly-Cellulose Non-Woven Cleanroom Wiper",
+    "dimensions_mm": "228 × 228 mm (9 × 9\") · 68 gsm · 55/45 Non-Woven",
+    "material_or_grade": "ISO Class 5–7 · 55% natural cellulose / 45% polyester hydroentangled non-woven wiper (68 gsm), zero chemical binders",
+    "key_specification": "Absorbency ≥ 340 mL/m² · High wet tensile strength · Low extractables for general ISO 5–7 maintenance",
+    "compat_reference": "Compatible with standard 9×9\" 68 gsm 55/45 poly-cellulose format (TX609 / Durx 670 format; for 100% cupro high-temp wiper see EC-WIP-250-CU in S05)",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-wip-909-nw-9x9-poly-cellulose-wiper/"
+  },
+  {
+    "sku_code": "EC-WIP-IPA-70",
+    "series": "S05",
+    "name_en": "EC-WIP-IPA-70 · Pre-Saturated 70% IPA / 30% DI Water Cleanroom Wipes (9×9\")",
+    "dimensions_mm": "228 × 228 mm (9 × 9\") · 68 gsm 55/45 · 70% IPA",
+    "material_or_grade": "ISO Class 5–6 · 68 gsm hydroentangled 55% cellulose / 45% polyester non-woven pre-saturated with 70% electronic-grade IPA / 30% 18 MΩ DI water (for laser-sealed 100% polyester IPA wipes, see EC-WIP-IPA-LS in S05)",
+    "key_specification": "Uniform saturation ratio reduces solvent VOC emissions & eliminates open squeeze bottles on production floors",
+    "compat_reference": "Standard 9×9\" 70% IPA / 30% DI pre-saturated industrial format",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-wip-ipa-70-presaturated-ipa-cleanroom-wipes/"
+  },
+  {
+    "sku_code": "EC-MAT-2436-BL",
+    "series": "S06",
+    "name_en": "EC-MAT-2436-BL · 24×36\" (600×900 mm) 30-Layer Blue Cleanroom Adhesive Sticky Mat",
+    "dimensions_mm": "600 × 900 mm (24 × 36\") · 30 Layers · Blue",
+    "material_or_grade": "ISO Class 5–7 · 30-layer low-density polyethylene (LDPE) film (35 µm/sheet) with water-based acrylic medium-tack adhesive, blue",
+    "key_specification": "Peel tack 380–450 g/25 mm · Reverse-numbered 1–30 corner tabs · Zero adhesive residue on epoxy/ESD flooring · Nominal 24×36\" — exact metric 600 × 900 mm (true imperial 610 × 914 mm on request)",
+    "compat_reference": "Standard 24×36\" (600×900 mm) cleanroom entrance format",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-mat-2436-bl-24x36-blue-cleanroom-sticky-mat/"
+  },
+  {
+    "sku_code": "EC-MAT-1836-WH",
+    "series": "S06",
+    "name_en": "EC-MAT-1836-WH · 18×36\" (450×900 mm) 30-Layer White Cleanroom Adhesive Sticky Mat",
+    "dimensions_mm": "450 × 900 mm (18 × 36\") · 30 Layers · White",
+    "material_or_grade": "ISO Class 5–7 · 30-layer white LDPE film (35 µm/sheet), water-based acrylic medium-tack adhesive, numbered corner tabs 1–30",
+    "key_specification": "White surface gives immediate visual contrast of dark footwear/carbon particles; peel tack 380–450 g/25 mm · Nominal 18×36\" — exact metric 450 × 900 mm (true imperial 457 × 914 mm on request)",
+    "compat_reference": "Standard 18×36\" (450×900 mm) compact cleanroom mat format",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-mat-1836-wh-18x36-white-cleanroom-sticky-mat/"
+  },
+  {
+    "sku_code": "EC-ESD-GLV-300",
+    "series": "S07",
+    "name_en": "EC-ESD-GLV-300 · 300 mm Powder-Free Class 100 Industrial Cleanroom Nitrile Gloves",
+    "dimensions_mm": "L 300 mm (12\") · 0.12 mm Palm · Sizes S–XL",
+    "material_or_grade": "ISO Class 5 (Class 100) · 100% synthetic nitrile, 300 mm (12\") overall length (extended beaded cuff), micro-textured fingertips, powder- & latex-free (industrial non-medical, non-PPE)",
+    "key_specification": "DI-water cleanroom chlorinated & washed; LPC (≥0.5 µm) ≤ 1200 counts/cm² (IEST-RP-CC005.4); surface resistance 10⁹–10¹⁰ Ω at 50% RH (ANSI/ESD SP15.1); silicone-free",
+    "compat_reference": "Standard 300 mm Class 100 cleanroom nitrile format (industrial supply)",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-esd-glv-300-class100-cleanroom-nitrile-gloves/"
+  },
+  {
+    "sku_code": "EC-ESD-TWZ-CF",
+    "series": "S07",
+    "name_en": "EC-ESD-TWZ-CF · Carbon-Fiber Tip ESD Precision Tweezers Set (10⁶–10⁸ Ω)",
+    "dimensions_mm": "L 130 mm · Replaceable CF Tips · 10⁶–10⁸ Ω",
+    "material_or_grade": "Low-magnetism austenitic stainless steel (316L / SA grade) body with replaceable static-dissipative carbon-filled polymer tips (ESD-PPS / ESD-PEEK grade, 10⁶–10⁸ Ω verified per batch; conductive 30% CF-PEEK 10²–10⁵ Ω available on request)",
+    "key_specification": "Tip surface resistance 10⁶–10⁸ Ω (IEC 61340-5-1); heat resistant to 220 °C continuous; zero metallic scratching on wafers/optics",
+    "compat_reference": "Compatible with standard 259CF / 249CF / 7CF ESD tweezer formats",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-esd-twz-cf-carbon-fiber-esd-tweezers/"
+  },
+  {
+    "sku_code": "EC-ESD-BMT-600",
+    "series": "S07",
+    "name_en": "EC-ESD-BMT-600 · 2.0 mm Dual-Layer Dissipative ESD Workbench Mat (600×1200 mm)",
+    "dimensions_mm": "600 × 1200 × 2.0 mm · 2×10 mm Snaps · Green/Grey",
+    "material_or_grade": "2.0 mm vulcanized dual-layer nitrile-butadiene rubber (NBR) ESD bench mat — anti-glare matte dissipative top + conductive black backing",
+    "key_specification": "Top surface resistance 10⁶–10⁹ Ω · Bottom conductive layer 10³–10⁵ Ω · Meets IEC 61340-5-1 · Pre-fitted 2 × 10 mm press studs",
+    "compat_reference": "Standard European 600×1200 mm 10 mm-snap ESD workbench format",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-esd-bmt-600-dissipative-esd-workbench-mat/"
+  },
+  {
+    "sku_code": "EC-SMT-DEK-520",
+    "series": "S08",
+    "name_en": "EC-SMT-DEK-520 · 520 mm × 10 m SMT Stencil Roll (DEK Horizon / Galaxy / NeoHorizon)",
+    "dimensions_mm": "Paper 520 mm × 10 m · Core 530 mm · ID 19.5 mm · OD ≈ 60 mm (max 62 mm)",
+    "material_or_grade": "56 gsm hydroentangled 55% woodpulp / 45% polyester binder-free SMT underwipe fabric on 19.5–20 mm ID notched core (530 mm core length; plastic or heavy paper core per DEK spindle)",
+    "key_specification": "High wet tensile strength prevents tearing under vacuum; zero loose lint clogging 0.3 mm fine-pitch BGA/QFN stencil apertures",
+    "compat_reference": "DEK Horizon / Galaxy / NeoHorizon (520 mm web / 530 mm notched core / Ø19.5 mm ID; other printer core formats in S08)",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-smt-dek-520-smt-stencil-underwipe-roll/"
+  },
+  {
+    "sku_code": "EC-PAP-A4-72G",
+    "series": "S08",
+    "name_en": "EC-PAP-A4-72G · A4 (210×297 mm) 72 gsm Ultra-Low-Particle Cleanroom Paper",
+    "dimensions_mm": "210 × 297 mm (A4) · 72 gsm · White / Blue",
+    "material_or_grade": "ISO Class 5–6 · 72 gsm virgin cellulose fiber impregnated with cleanroom-grade polymer binder to lock paper dust inside the sheet",
+    "key_specification": "Ultra-low particle shedding & low extractable ions; high toner adhesion for laser printers; smooth writing with cleanroom pens; IPA-resistant ink hold",
+    "compat_reference": "Standard European DIN A4 (210×297 mm) ISO 5–6 cleanroom documentation paper",
+    "datasheet_page_url": "https://eurocleanroom.eu/en/part/ec-pap-a4-72g-low-particle-cleanroom-paper/"
+  }
+]
